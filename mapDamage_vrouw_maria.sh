@@ -11,9 +11,8 @@
 
 set -euo pipefail
 
-BASE=${CW_BASE:-/scratch/project_2019675/the_coffee_wrecks}
-source $BASE/pipeline/config.sh
-source $BASE/load_modules.sh
+source /scratch/project_2019675/the_coffee_wrecks/pipeline/config.sh
+source $CW_REPO/load_modules.sh
 module load samtools/1.21
 module load picard/3.3.0
 module load mapdamage2/2.2.3
